@@ -1,0 +1,14 @@
+# sockroute example configuration
+# Copy this file to config.toml and edit for your environment.
+
+[tunnels.net1]
+proxy   = "socks5://127.0.0.1:1080"
+gateway = "10.0.0.1"
+subnet  = "255.255.255.0"
+ip_list = "net1_ips.txt"
+
+[tunnels.net2]
+proxy   = "socks5://127.0.0.1:1081"
+gateway = "10.0.1.1"
+subnet  = "255.255.255.0"
+ip_list = "net2_ips.txt"

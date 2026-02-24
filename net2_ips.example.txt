@@ -1,0 +1,4 @@
+# Example IP list for tunnel net2
+# One IP per line. Lines starting with # are comments.
+198.51.100.10   # example host C
+198.51.100.20   # example host D

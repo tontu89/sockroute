@@ -1,0 +1,46 @@
+# Build output
+dist/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Go coverage
+*.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Embedded assets (large binaries - should not be in git)
+internal/embedded/assets/linux/tun2socks
+internal/embedded/assets/windows/tun2socks.exe
+internal/embedded/assets/windows/wintun.dll
+
+# Config and IP lists (user-specific, may contain sensitive data)
+config.toml
+*_ips.txt
+
+# Extracted runtime files
+.sockroute/
